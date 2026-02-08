@@ -1,0 +1,65 @@
+# Unity Generated Folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+
+# Unity / IDE files
+*.csproj
+*.unityproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Crash reports
+sysinfo.txt
+
+# Addressables / Asset Bundles
+ServerData/
+*.bin*
+*.bundle*
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Environment / Secrets (future)
+.env
+.env.*
+*.env
+
+# Node / Backend future-proofing
+node_modules/
+
+# Builds
+*.apk
+*.aab
+*.ipa
+*.app
+*.exe
+*.dmg
+*.xcodeproj
+*.xcworkspace
