@@ -7,79 +7,79 @@ Complete checklist to bootstrap the Unity project foundation for Phase 1 (Single
 ---
 ## Section 1: Unity Project Creation
 ### 1.1 Create Unity Project
-- [ ] Open Unity Hub
-- [ ] Click "New Project"
-- [ ] Select "2D (URP)" template
-- [ ] **Project Name:** `GrowUnitySandbox`
-- [ ] **Location:** Select appropriate directory
-- [ ] **Unity Version:** 2022.3 LTS or newer (recommended)
-- [ ] Click "Create" and wait for Unity to initialize
+- [x] Open Unity Hub
+- [x] Click "New Project"
+- [x] Select "2D (URP)" template
+- [x] **Project Name:** `GrowUnitySandbox`
+- [x] **Location:** Select appropriate directory
+- [x] **Unity Version:** 2022.3 LTS or newer (recommended)
+- [x] Click "Create" and wait for Unity to initialize
 ### 1.2 Verify Project Opens
-- [ ] Unity Hub shows the project
-- [ ] Click "Open" to launch Unity Editor
-- [ ] Editor opens without errors
-- [ ] No console errors on startup
-- [ ] Scene view displays correctly
-- [ ] Inspector panel works
+- [x] Unity Hub shows the project
+- [x] Click "Open" to launch Unity Editor
+- [x] Editor opens without errors
+- [x] No console errors on startup
+- [x] Scene view displays correctly
+- [x] Inspector panel works
 ---
 ## Section 2: Project Structure
 ### 2.1 Create _Project Folder
-- [ ] Navigate to `Assets/` in Project window
-- [ ] Right-click > Create > Folder
-- [ ] Name folder: `_Project`
-- [ ] Verify folder created at `Assets/_Project/`
+- [x] Navigate to `Assets/` in Project window
+- [x] Right-click > Create > Folder
+- [x] Name folder: `_Project`
+- [x] Verify folder created at `Assets/_Project/`
 ### 2.2 Create Documentation Files (in _Project/)
-- [ ] Create `AGENT.md` in `Assets/_Project/`
-- [ ] Create `PROJECT_BLUEPRINT.md` in `Assets/_Project/`
-- [ ] Create `SETUP_CHECKLIST.md` in `Assets/_Project/` (this file)
-- [ ] Create `README.md` in `Assets/_Project/`
+- [x] Create `AGENT.md` in `Assets/_Project/`
+- [x] Create `PROJECT_BLUEPRINT.md` in `Assets/_Project/`
+- [x] Create `SETUP_CHECKLIST.md` in `Assets/_Project/` (this file)
+- [x] Create `README.md` in `Assets/_Project/`
 ### 2.3 Create Core Scripts Folder
-- [ ] Create `Scripts/` folder in `Assets/`
-- [ ] Create `Scripts/Core/` folder
+- [x] Create `Scripts/` folder in `Assets/`
+- [x] Create `Scripts/Core/` folder
 ### 2.4 Create Game Scripts Folders
-- [ ] Create `Scripts/Player/` folder
-- [ ] Create `Scripts/World/` folder
-- [ ] Create `Scripts/Blocks/` folder
-- [ ] Create `Scripts/UI/` folder
-- [ ] Create `Scripts/Camera/` folder
+- [x] Create `Scripts/Player/` folder
+- [x] Create `Scripts/World/` folder
+- [x] Create `Scripts/Blocks/` folder
+- [x] Create `Scripts/UI/` folder
+- [x] Create `Scripts/Camera/` folder
 ### 2.5 Create Future Systems Folders (for Phase 2+)
-- [ ] Create `Scripts/Network/` folder
-- [ ] Create `Scripts/Chat/` folder
-- [ ] Create `Scripts/Authentication/` folder
+- [x] Create `Scripts/Network/` folder
+- [x] Create `Scripts/Chat/` folder
+- [x] Create `Scripts/Authentication/` folder
 ### 2.6 Create Assets Folders
-- [ ] Create `Prefabs/` folder in `Assets/`
-- [ ] Create `Prefabs/Player/` folder
-- [ ] Create `Prefabs/Blocks/` folder
-- [ ] Create `Prefabs/UI/` folder
-- [ ] Create `Scenes/` folder in `Assets/` (may already exist)
-- [ ] Create `Sprites/` folder in `Assets/`
-- [ ] Create `Sprites/Player/` folder
-- [ ] Create `Sprites/Blocks/` folder
-- [ ] Create `Sprites/UI/` folder
-- [ ] Create `Materials/` folder in `Assets/`
-- [ ] Create `Resources/` folder in `Assets/`
-- [ ] Create `Resources/Configs/` folder
-- [ ] Create `ScriptableObjects/` folder in `Assets/`
-- [ ] Create `ScriptableObjects/BlockTypes/` folder
-- [ ] Create `ScriptableObjects/WorldConfigs/` folder
+- [x] Create `Prefabs/` folder in `Assets/`
+- [x] Create `Prefabs/Player/` folder
+- [x] Create `Prefabs/Blocks/` folder
+- [x] Create `Prefabs/UI/` folder
+- [x] Create `Scenes/` folder in `Assets/` (may already exist)
+- [x] Create `Sprites/` folder in `Assets/`
+- [x] Create `Sprites/Player/` folder
+- [x] Create `Sprites/Blocks/` folder
+- [x] Create `Sprites/UI/` folder
+- [x] Create `Materials/` folder in `Assets/`
+- [x] Create `Resources/` folder in `Assets/`
+- [x] Create `Resources/Configs/` folder
+- [x] Create `ScriptableObjects/` folder in `Assets/`
+- [x] Create `ScriptableObjects/BlockTypes/` folder
+- [x] Create `ScriptableObjects/WorldConfigs/` folder
 ### 2.7 Verify Folder Structure
-- [ ] All folders created successfully
-- [ ] Folder names follow PascalCase
-- [ ] No accidental duplicate folders
-- [ ] Hierarchy is correct (3-4 levels max)
+- [x] All folders created successfully
+- [x] Folder names follow PascalCase
+- [x] No accidental duplicate folders
+- [x] Hierarchy is correct (3-4 levels max)
 ---
 ## Section 3: Unity Package Verification
 ### 3.1 Verify Core Packages
 Open **Window > Package Manager** and verify:
-- [ ] **Universal RP** - Version 17.3.0 or newer installed ✅
-- [ ] **2D Tilemap** - Version 1.0.0 or newer installed ✅
-- [ ] **2D Tilemap Extras** - Version 6.0.1 or newer installed ✅
-- [ ] **2D Sprite** - Version 1.0.0 or newer installed ✅
-- [ ] **Input System** - Version 1.18.0 or newer installed ✅
-- [ ] **Test Framework** - Version 1.6.0 or newer installed ✅
-- [ ] **TextMeshPro** - Version 3.0+ installed ✅
+- [x] **Universal RP** - Version 17.3.0 or newer installed ✅
+- [x] **2D Tilemap** - Version 1.0.0 or newer installed ✅
+- [x] **2D Tilemap Extras** - Version 6.0.1 or newer installed ✅
+- [x] **2D Sprite** - Version 1.0.0 or newer installed ✅
+- [x] **Input System** - Version 1.18.0 or newer installed ✅
+- [x] **Test Framework** - Version 1.6.0 or newer installed ✅
+- [x] **TextMeshPro** - Version 3.0+ installed ✅
 ### 3.2 Package Configuration
-- [ ] Set Input System to "Both" (old and new) for Phase 1
+- [x] Set Input System to "Both" (old and new) for Phase 1
   - **Edit > Project Settings > Player > Other Settings > Active Input Handling**
   - Select "Both"
 ### 3.3 Mirror Networking (Phase 2 - SKIP for Phase 0)
@@ -87,33 +87,33 @@ Open **Window > Package Manager** and verify:
 ---
 ## Section 4: Project Settings Configuration
 ### 4.1 Editor Settings
-- [ ] **Edit > Preferences > General**
-  - [ ] **Editor Language:** English (recommended)
-  - [ ] **Auto Refresh:** On
-  - [ ] **Enter Play Mode Options:** Enabled (for faster testing)
-  - [ ] **Compress Assets On Import:** On
+- [x] **Edit > Preferences > General**
+  - [x] **Editor Language:** English (recommended)
+  - [x] **Auto Refresh:** On
+  - [x] **Enter Play Mode Options:** Enabled (for faster testing)
+  - [x] **Compress Assets On Import:** On
 ### 4.2 Project Settings - Editor
-- [ ] **Edit > Project Settings > Editor**
-  - [ ] **Version Control:** Mode: Visible Meta Files
-  - [ ] **Asset Serialization:** Mode: Force Text
-  - [ ] **Default Behavior Mode:** 2D
+- [x] **Edit > Project Settings > Editor**
+  - [x] **Version Control:** Mode: Visible Meta Files
+  - [x] **Asset Serialization:** Mode: Force Text
+  - [x] **Default Behavior Mode:** 2D
 ### 4.3 Project Settings - Physics 2D
-- [ ] **Edit > Project Settings > Physics 2D**
-  - [ ] **Gravity Y:** -9.81 (default, won't affect top-down)
-  - [ ] **Default Solver Velocity Iterations:** 8
-  - [ ] **Default Solver Position Iterations:** 3
-  - [ ] **Queries Hit Triggers:** Check
-  - [ ] **Queries Start In Colliders:** Check
+- [x] **Edit > Project Settings > Physics 2D**
+  - [x] **Gravity Y:** -9.81 (default, won't affect top-down)
+  - [x] **Default Solver Velocity Iterations:** 8
+  - [x] **Default Solver Position Iterations:** 3
+  - [x] **Queries Hit Triggers:** Check
+  - [x] **Queries Start In Colliders:** Check
 ### 4.4 Project Settings - Time
-- [ ] **Edit > Project Settings > Time**
-  - [ ] **Fixed Timestep:** 0.02 (50 physics updates/second)
-  - [ ] **Maximum Allowed Timestep:** 0.1
+- [x] **Edit > Project Settings > Time**
+  - [x] **Fixed Timestep:** 0.02 (50 physics updates/second)
+  - [x] **Maximum Allowed Timestep:** 0.1
 ### 4.5 Project Settings - Quality
-- [ ] **Edit > Project Settings > Quality**
-  - [ ] **Default Quality Level:** Fastest (for MVP performance)
-  - [ ] **VSync Count:** Don't Sync (target 60+ FPS)
+- [x] **Edit > Project Settings > Quality**
+  - [x] **Default Quality Level:** Fastest (for MVP performance)
+  - [x] **VSync Count:** Don't Sync (target 60+ FPS)
 ### 4.6 Project Settings - Tags and Layers
-- [ ] **Edit > Project Settings > Tags and Layers**
+- [x] **Edit > Project Settings > Tags and Layers**
 **Add Tags:**
 - [ ] Add Tag: `Player`
 - [ ] Add Tag: `Block`
@@ -122,54 +122,54 @@ Open **Window > Package Manager** and verify:
 - [ ] Layer 7: `Blocks`
 - [ ] Layer 8: `UI`
 ### 4.7 Project Settings - Player
-- [ ] **Edit > Project Settings > Player**
+- [x] **Edit > Project Settings > Player**
 **Resolution and Presentation:**
-- [ ] **Fullscreen Mode:** Windowed
-- [ ] **Default Screen Width:** 1920
-- [ ] **Default Screen Height:** 1080
+- [x] **Fullscreen Mode:** Windowed
+- [x] **Default Screen Width:** 1920
+- [x] **Default Screen Height:** 1080
 - [ ] **Mac Retina Support:** Disabled (for performance)
 **Other Settings:**
-- [ ] **Scripting Backend:** IL2CPP
-- [ ] **API Compatibility Level:** .NET Standard 2.1
-- [ ] **Active Input Handling:** Both (Phase 1-5)
+- [x] **Scripting Backend:** IL2CPP
+- [x] **API Compatibility Level:** .NET Standard 2.1
+- [x] **Active Input Handling:** Both (Phase 1-5)
 ### 4.8 Graphics Settings
-- [ ] **Edit > Project Settings > Graphics**
-  - [ ] **Scriptable Render Pipeline Settings:** URP Asset exists
-  - [ ] Verify 2D Renderer is configured
+- [x] **Edit > Project Settings > Graphics**
+  - [x] **Scriptable Render Pipeline Settings:** URP Asset exists
+  - [x] Verify 2D Renderer is configured
 ---
 ## Section 5: Initial Scene Setup
 ### 5.1 Rename SampleScene
-- [ ] Open `Assets/Scenes/SampleScene.unity`
-- [ ] **File > Save As...**
-- [ ] Navigate to `Assets/Scenes/`
-- [ ] Name: `MainScene.unity`
-- [ ] Click "Save"
-- [ ] Delete `SampleScene.unity` (optional)
+- [x] Open `Assets/Scenes/SampleScene.unity`
+- [x] **File > Save As...**
+- [x] Navigate to `Assets/Scenes/`
+- [x] Name: `MainScene.unity`
+- [x] Click "Save"
+- [x] Delete `SampleScene.unity` (optional)
 ### 5.2 Configure Main Camera
-- [ ] Select Main Camera in Hierarchy
-- [ ] **Inspector > Camera**
-  - [ ] **Position:** (0, 0, -10)
-  - [ ] **Rotation:** (0, 0, 0)
-  - [ ] **Scale:** (1, 1, 1)
-  - [ ] **Projection:** Orthographic
-  - [ ] **Size:** 10
-  - [ ] **Near Clip Plane:** 0.3
-  - [ ] **Far Clip Plane:** 1000
-  - [ ] **Background Color:** Dark Gray (50, 50, 50, 255)
+- [x] Select Main Camera in Hierarchy
+- [x] **Inspector > Camera**
+  - [x] **Position:** (0, 0, -10)
+  - [x] **Rotation:** (0, 0, 0)
+  - [x] **Scale:** (1, 1, 1)
+  - [x] **Projection:** Orthographic
+  - [x] **Size:** 10
+  - [x] **Near Clip Plane:** 0.3
+  - [x] **Far Clip Plane:** 1000
+  - [x] **Background Color:** Dark Gray (50, 50, 50, 255)
 ### 5.3 Configure Directional Light
-- [ ] Select Directional Light in Hierarchy
-- [ ] **Inspector > Light**
-  - [ ] **Type:** 2D (or Directional)
-  - [ ] **Color:** White (255, 255, 255, 255)
-  - [ ] **Intensity:** 1.0
+- [x] Select Directional Light in Hierarchy
+- [x] **Inspector > Light**
+  - [x] **Type:** 2D (or Directional)
+  - [x] **Color:** White (255, 255, 255, 255)
+  - [x] **Intensity:** 1.0
 ### 5.4 Create World GameObject
-- [ ] Right-click in Hierarchy > Create Empty
-- [ ] Name: `World`
-- [ ] **Position:** (0, 0, 0)
-- [ ] **Rotation:** (0, 0, 0)
-- [ ] **Scale:** (1, 1, 1)
+- [x] Right-click in Hierarchy > Create Empty
+- [x] Name: `World`
+- [x] **Position:** (0, 0, 0)
+- [x] **Rotation:** (0, 0, 0)
+- [x] **Scale:** (1, 1, 1)
 ### 5.5 Create Canvas for UI
-- [ ] Right-click in Hierarchy > UI > Canvas
+- [] Right-click in Hierarchy > UI > Canvas
 - [ ] **Inspector > Canvas**
   - [ ] **Render Mode:** Screen Space - Overlay
   - [ ] **Canvas Scaler:**
